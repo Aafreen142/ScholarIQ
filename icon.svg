@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#1B365D" />
+  <rect x="28" y="28" width="456" height="456" rx="74" stroke="#E5DEC9" stroke-opacity="0.28" stroke-width="6" />
+  <!-- Graduation Cap & Open Book Collegiate Crest -->
+  <path d="M256 122L108 188L256 254L404 188L256 122Z" fill="#FAF6EC" />
+  <path d="M168 219V286C168 312 207 334 256 334C305 334 344 312 344 286V219L256 258L168 219Z" fill="#D4AF37" />
+  <path d="M382 200V284" stroke="#FAF6EC" stroke-width="14" stroke-linecap="round" />
+  <circle cx="382" cy="296" r="14" fill="#D4AF37" />
+  <path d="M150 364C186 350 222 350 256 368C290 350 326 350 362 364" stroke="#FAF6EC" stroke-width="16" stroke-linecap="round" />
+</svg>

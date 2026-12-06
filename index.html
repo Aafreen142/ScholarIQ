@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScholarIQ — Your Personal AI Research Assistant</title>
+    <meta name="description" content="Your personal AI research assistant with RAG, dense vector embeddings, semantic search, study comparison, literature reviews, and citation generation." />
+    <meta property="og:title" content="ScholarIQ — Your Personal AI Research Assistant" />
+    <meta property="og:description" content="AI-powered academic research platform with RAG, dense vector embeddings, semantic search, study comparison, literature reviews, and citation generation." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1B365D" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ScholarIQ" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('root').innerHTML =
+          '<div style="max-width:600px;margin:64px auto;padding:32px;font-family:system-ui,sans-serif;background:#FAF7F0;border:1px solid #DFD8C8;border-radius:12px;color:#171614;line-height:1.6">' +
+          '<h1 style="margin:0 0 12px;font-size:22px;color:#1B365D;">ScholarIQ Needs Its Server Running</h1>' +
+          '<p style="margin:0 0 12px;font-size:14px;">Opening <code>index.html</code> directly as a local file (<code>file://</code>) cannot run React/TypeScript modules or the AI backend.</p>' +
+          '<p style="margin:0;font-size:14px;">Open the live ScholarIQ web URL instead, or run <code>npm install &amp;&amp; npm run dev</code> in the project folder and visit <code>http://localhost:3000</code>.</p>' +
+          '</div>';
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
